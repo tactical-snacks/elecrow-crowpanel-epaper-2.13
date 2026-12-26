@@ -2,17 +2,13 @@
 
 Unofficial datasheet for Elecrow SKU DIE01021S. Elecrow publishes no board datasheet, so this one is compiled from:
 
-- **SCH / BRD**: Elecrow's V1.2 Eagle [schematic](schematic/CrowPanel-2.13E_V1.2.sch) and [layout](schematic/CrowPanel-2.13E_V1.2.brd)
+- **SCH / BRD**: Elecrow's V1.2 schematic and layout ([Eagle files](https://github.com/Elecrow-RD/CrowPanel-ESP32-2.13-E-paper-HMI-Display-with-122-250/tree/HEAD/Eagle_SCH%26PCB/V1.2))
 - **Elecrow**: the readme in [Elecrow's repository](https://github.com/Elecrow-RD/CrowPanel-ESP32-2.13-E-paper-HMI-Display-with-122-250)
-- the part datasheets in [datasheets/](datasheets/), cited by PDF page
+- the part datasheets, cited by PDF page. Most are in [datasheets/](datasheets/); the rest are linked
 
 Nothing here was measured on a board. Items marked *derived* are calculated or read from the circuit.
 
-| Front | Back |
-|---|---|
-| ![Front](images/front.png) | ![Back](images/back.jpg) |
-
-Labelled view: [overview.jpg](images/overview.jpg). The back photo shows an earlier board marked V0.4, so parts may differ from V1.2 (the flash chip package does). Images from the [Elecrow product page](https://www.elecrow.com/crowpanel-esp32-2-13-e-paper-hmi-display-with-122-250-resolution-black-white-color-driven-by-spi-interface.html).
+Product images (Elecrow): [front](https://www.elecrow.com/media/catalog/product/2/_/2.13inch_hmi_e_paper_display.png), [back](https://www.elecrow.com/media/catalog/product/t/h/the_backside_of_the_2.13inch_hmi_e_paper_display.jpg), [labelled overview](https://www.elecrow.com/media/catalog/product/h/a/hardware_overview_of_2.13inch_hmi_e_paper_display.jpg). The back photo shows an earlier board marked V0.4, so parts may differ from V1.2 (the flash chip package does).
 
 ## Summary
 
@@ -39,8 +35,8 @@ Elecrow lists 31.2 x 63.19 mm as the display's active area. That is the board ou
 | U4 | CH340K | USB-serial | [CH340 v3C](datasheets/CH340_v3C.pdf) |
 | U2 | RY3420 | 3.3 V buck converter | [RY3420](datasheets/RY3420.pdf) |
 | U6 | "4054A" | Battery charger | [TP4054](datasheets/TP4054_reference-for-U6.pdf), **reference only** |
-| U5 | UMH3N | Auto-reset dual transistor | [UMH3N](datasheets/UMH3N.pdf) |
-| U8, U9 | HXY2101EI | Power-path P-MOSFETs | [HXY2101EI](datasheets/HXY2101EI.pdf) |
+| U5 | UMH3N | Auto-reset dual transistor | [UMH3N](https://fscdn.rohm.com/en/products/databook/datasheet/discrete/transistor/digital/emh3t2r-e.pdf) (external) |
+| U8, U9 | HXY2101EI | Power-path P-MOSFETs | [HXY2101EI](https://atta.szlcsc.com/upload/public/pdf/source/20260612/688C3FCACBD532F04E27856868F8D353.pdf) (external) |
 | Q4 | Si1308EDL | E-paper boost switch | [Si1308EDL](datasheets/Si1308EDL.pdf) |
 | Q1, Q2, Q7, Q8 | 2N7002W | UART level shifters | [2N7002W](datasheets/2N7002W.pdf) (Diodes Inc.) |
 | Q9 | 2N7002 | E-paper power switch | Same family as 2N7002W |
@@ -193,8 +189,8 @@ Battery ---- D3, U9 --+
 | RY3420 | [ChipDip mirror](https://static.chipdip.ru/lib/402/DOC014402816.pdf) of the RYCHIP document |
 | TP4054_reference-for-U6 | [DigiKey](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6128/TP4054-5272.pdf) |
 | JD79661AA v1.0.4 | Not included. Available from [Elecrow's repository](https://github.com/Elecrow-RD/CrowPanel-ESP32-2.13-E-paper-HMI-Display-with-122-250/blob/HEAD/Datasheet/EK79029DS-JD79661_Datasheet.pdf) |
-| UMH3N | [ROHM](https://fscdn.rohm.com/en/products/databook/datasheet/discrete/transistor/digital/emh3t2r-e.pdf) |
-| HXY2101EI | [LCSC mirror](https://atta.szlcsc.com/upload/public/pdf/source/20260612/688C3FCACBD532F04E27856868F8D353.pdf) of the HXY document |
+| UMH3N | Not included. Available from [ROHM](https://fscdn.rohm.com/en/products/databook/datasheet/discrete/transistor/digital/emh3t2r-e.pdf) |
+| HXY2101EI | Not included. Available from the [LCSC mirror](https://atta.szlcsc.com/upload/public/pdf/source/20260612/688C3FCACBD532F04E27856868F8D353.pdf) of the HXY document |
 | Si1308EDL | [Vishay](https://www.vishay.com/docs/63399/si1308edl.pdf) |
 | 2N7002W | [Diodes Inc.](https://www.diodes.com/assets/Datasheets/ds30099.pdf) |
 
