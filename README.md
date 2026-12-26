@@ -8,7 +8,7 @@ PlatformIO (Arduino) project that shows centered text on an Elecrow CrowPanel ES
 2. Change the text in `src/main.cpp`.
 3. Build and upload with PlatformIO. The serial monitor runs at 115200 baud and prints `done` after the display refreshes.
 
-Pins are in `include/pins.h`. Build output goes to `%LOCALAPPDATA%\pio-build\epaper_hello_world`.
+Pins are in `include/pins.h`.
 
 ## Display driver
 
