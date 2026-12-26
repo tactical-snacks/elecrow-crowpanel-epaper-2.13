@@ -1,4 +1,4 @@
-# epaper_hello_world
+# elecrow-crowpanel-epaper-2.13
 
 PlatformIO (Arduino) project that shows centered text on an Elecrow CrowPanel ESP32 2.13" e-paper display, SKU DIE01021S, hardware V1.2.
 
